@@ -1,0 +1,28 @@
+.caixa{
+    border: 3px solid #0e2ddf;
+    border-radius: 10px;
+    background-color: rgb(255, 254, 254);
+    padding: 20px;
+    margin: 30px;
+    width: 310px;
+    justify-self: center;
+}
+h3{
+    color: #0e2ddf;
+    margin: 0%;
+}
+#botao1{
+    background-color: red;
+    color: white;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px;
+
+}
+#botao2{
+    background-color: blue;
+    color: white;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px;
+}
